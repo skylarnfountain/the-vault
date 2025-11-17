@@ -1,0 +1,29 @@
+/* Change internal link color */
+.markdown-preview-view .internal-link,
+.cm-s-obsidian span.cm-hmd-internal-link {
+  color: rgb(125, 126, 128) !important;
+}
+/* Change external link color */
+.markdown-preview-view .external-link,
+.cm-s-obsidian span.cm-link {
+  color: rgb(125, 126, 128) !important;
+}
+
+.markdown-preview-view .internal-link,
+.cm-s-obsidian span.cm-hmd-internal-link,
+.markdown-source-view .internal-link,
+.cm-s-obsidian span.cm-link {
+  color: rgb(125, 126, 128) !important;
+}
+
+body {
+      --link-color: var(--ctp-sapphire); /* Internal link color, using a Catppuccin variable */
+      --link-color-hover: var(--ctp-blue); /* Internal link hover color */
+      --link-external-color: var(--ctp-mauve); /* External link color */
+      --link-external-color-hover: var(--ctp-lavender); /* External link hover color */
+    }
+
+    /* Additional styling for links in editor mode if needed */
+    .cm-s-obsidian span.cm-url {
+      color: var(--ctp-sapphire) !important; /* Example for links in source mode */
+    }
